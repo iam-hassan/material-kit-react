@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@devias-io](https://github.com/devias-io) in [devias-io/material-kit-react](https://github.com/devias-io/material-kit-react).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 ## [Devias Kit - React](https://material-kit-react.devias.io/)
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
